@@ -1,0 +1,13 @@
+{
+  "name": "rdedupe-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deduplicate model responses by normalized similarity buckets.",
+  "author": "Chloe L.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
